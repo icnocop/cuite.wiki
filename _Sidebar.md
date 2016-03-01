@@ -1,5 +1,5 @@
 __Introduction__
-* [[Why CUITe? (TODO)]]
+* [[Why CUITe? [TODO]]]
 * [[Supported technologies (TODO)]]
 
 __Getting started__
