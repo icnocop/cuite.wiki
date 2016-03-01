@@ -1,23 +1,23 @@
 __Introduction__
 * [[Why CUITe?]] [TODO]
-* [[Supported technologies (TODO)]]
+* [[Supported technologies]] [TODO]
 
 __Getting started__
-* [[Installing (TODO)]]
-* [[My first test (TODO)]]
+* [[Installing]] [TODO]
+* [[My first test]] [TODO]
 
 __Features__
-* [[Page objects (TODO)]]
-* [[Workflows (TODO)]]
+* [[Page objects]] [TODO]
+* [[Workflows]] [TODO]
 
 __HTML support__
-* [[Test a HTML tag (TODO)]]
+* [[Test a HTML tag]] [TODO]
 
 __WPF support__
-* [[(TODO)]]
+* [TODO]
 
 __WinForms support__
-* [[(TODO)]]
+* [TODO]
 
 __Silverlight support__
-* [[(TODO)]]
+* [TODO]
