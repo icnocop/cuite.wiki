@@ -11,6 +11,7 @@ __Features__
 * [[Workflows]] [TODO]
 
 __HTML support__
+* [[CUITe Object Recorder]] [TODO]
 * [[Test a HTML tag]] [TODO]
 
 __WPF support__
