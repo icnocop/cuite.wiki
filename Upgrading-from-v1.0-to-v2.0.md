@@ -15,8 +15,8 @@ All other search properties can use the generic `By.SearchProperties("OtherSearc
 
 The new fluent syntax requires adding the using statement `using CUITe.SearchConfigurations;`.
 
-6. Replace all controls referenced by their old type to the new type.
-  For example, replace the following:
-| Old | New |
-|---|---|
-| SlButton | SilverlightButton |
+6. Replace all controls referenced by their old type to the new type.  
+  For example, replace the following:  
+| Old | New |  
+|---|---|  
+| SlButton | SilverlightButton |  
