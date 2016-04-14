@@ -12,3 +12,11 @@
 | "ControlId=1234"         | By.Id("1234")               | .AndId("1234")  |
 | "ClassName=MyClassName"  | By.ClassName("MyClassName") | .AndClassName("MyClassName") | 
 All other search properties can use the generic `By.SearchProperties("OtherSearchProperty=Value")` or `.AndSearchProperties("OtherSearchProperty=Value")`  
+
+The new fluent syntax requires adding the using statement `using CUITe.SearchConfigurations;`.
+
+6. Replace all controls referenced by their old type to the new type.
+  For example, replace the following:
+| Old | New |
+|---|---|
+| SlButton | SilverlightButton |
