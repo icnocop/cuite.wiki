@@ -10,6 +10,7 @@
 |---|---|---|
 | "Name=MyControlName"     | By.Name("MyControlName")    | .AndName("MyControlName") |
 | "ControlId=1234"         | By.Id("1234")               | .AndId("1234")  |
+| "Automationid=MyAutomationId" | By.Automationid("MyAutomationId") | .AndAutomationid("MyAutomationId") |
 | "ClassName=MyClassName"  | By.ClassName("MyClassName") | .AndClassName("MyClassName") | 
 All other search properties can use the generic `By.SearchProperties("OtherSearchProperty=Value")` or `.AndSearchProperties("OtherSearchProperty=Value")`  
 
