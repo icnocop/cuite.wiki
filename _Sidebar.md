@@ -22,3 +22,6 @@ __WinForms support__
 
 __Silverlight support__
 * [TODO]
+
+__Upgrading from v1.0 to v2.0__
+* [[Upgrading from v1.0 to v2.0]]
