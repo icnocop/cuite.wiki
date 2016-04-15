@@ -50,3 +50,10 @@
   | SlTable | SilverlightTable |
   | SlText | SilverlightText|
   | SlTree | SilverlightTree |
+
+8. Replace deprecated methods with their equivalent property setters.
+  For example, replace the following:
+
+  | Old | New |
+  |---|---|
+  | .SetText("MyText") | .Text = "MyText" |
