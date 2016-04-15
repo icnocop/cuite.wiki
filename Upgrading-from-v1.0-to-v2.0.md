@@ -12,12 +12,13 @@
 6. Replace all search properties with their equivalent fluent syntax.  
   For example, replace the following:  
 
-  | Old | New | Alternate |
-  |---|---|---|
-  | `"Name=MyControlName"`     | `By.Name("MyControlName")`    | `.AndName("MyControlName")` |
-  | `"ControlId=1234"`         | `By.Id("1234")`               | `.AndId("1234")`  |
+  | Old                             | New                                 | Alternate                            |
+  |---------------------------------|-------------------------------------|--------------------------------------|
+  | `"Name=MyControlName"`          | `By.Name("MyControlName")`          | `.AndName("MyControlName")`          |
+  | `"ControlId=1234"`              | `By.Id("1234")`                     | `.AndId("1234")`                     |
   | `"Automationid=MyAutomationId"` | `By.Automationid("MyAutomationId")` | `.AndAutomationid("MyAutomationId")` |
-  | `"ClassName=MyClassName"`  | `By.ClassName("MyClassName")` | `.AndClassName("MyClassName")` | 
+  | `"ClassName=MyClassName"`       | `By.ClassName("MyClassName")`       | `.AndClassName("MyClassName")`       |  
+
   All other search properties can use the generic `By.SearchProperties("OtherSearchProperty=Value")` or `.AndSearchProperties("OtherSearchProperty=Value")`  
 
   The new fluent syntax requires adding the using statement `using CUITe.SearchConfigurations;`.
@@ -25,8 +26,8 @@
 7. Replace all controls referenced by their old type to the new type.  
   For example, replace the following:  
 
-  | Old | New |  
-  |---|---|  
+  | Old             | New                      |  
+  |-----------------|--------------------------|  
   | `BrowserWindow` | `BrowserWindowUnderTest` |
   | `SlButton`      | `SilverlightButton`      |  
   | `SlCalendar`    | `SilverlightCalendar`    |
@@ -54,8 +55,8 @@
 8. Replace deprecated methods with their equivalent property getters and setters.  
   For example, replace the following:
 
-  | Old | New |
-  |---|---|
-  | .GetText() | .Text |
-  | .SetText("MyText") | .Text = "MyText" |
-  | .UnWrap() | .SourceControl |
+  | Old                  | New                |
+  |----------------------|--------------------|
+  | `.GetText()`         | `.Text`            |
+  | `.SetText("MyText")` | `.Text = "MyText"` |
+  | `.UnWrap()`          | `.SourceControl`   |
