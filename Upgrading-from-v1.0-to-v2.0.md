@@ -62,6 +62,8 @@
   | `.UnWrap()`          | `.SourceControl`   |  
 
 9. If inheriting from SilverlightControl, change the constructor as follows:  
+
   | Old                                        | New                                       |  
   |--------------------------------------------|-------------------------------------------|  
   | `MyCustomControl(string searchParameters)` | `MyCustomControl(By searchConfiguration)` |  
+  
