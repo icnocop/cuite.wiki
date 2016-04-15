@@ -27,6 +27,7 @@
 
   | Old | New |  
   |---|---|  
+  | BrowserWindow | BrowserWindowUnderTest |
   | SlButton | SilverlightButton |  
   | SlCalendar | SilverlightCalendar |
   | SlCell | SilverlightCell |
