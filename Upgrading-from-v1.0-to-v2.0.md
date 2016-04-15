@@ -58,3 +58,4 @@
   |---|---|
   | .GetText() | .Text |
   | .SetText("MyText") | .Text = "MyText" |
+  | .UnWrap() | .SourceControl |
