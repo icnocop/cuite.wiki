@@ -55,8 +55,13 @@
 8. Replace deprecated methods with their equivalent property getters and setters.  
   For example, replace the following:
 
-  | Old                  | New                |
-  |----------------------|--------------------|
-  | `.GetText()`         | `.Text`            |
-  | `.SetText("MyText")` | `.Text = "MyText"` |
-  | `.UnWrap()`          | `.SourceControl`   |
+  | Old                  | New                |  
+  |----------------------|--------------------|  
+  | `.GetText()`         | `.Text`            |  
+  | `.SetText("MyText")` | `.Text = "MyText"` |  
+  | `.UnWrap()`          | `.SourceControl`   |  
+
+9. If inheriting from SilverlightControl, change the constructor as follows:  
+  | Old                                        | New                                       |  
+  |--------------------------------------------|-------------------------------------------|  
+  | `MyCustomControl(string searchParameters)` | `MyCustomControl(By searchConfiguration)` |  
